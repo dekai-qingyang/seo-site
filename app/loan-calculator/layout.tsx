@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Loan Calculator | LoanFormulas",
+  title: "Loan Calculator - Monthly Payments & Total Interest | LoanFormulas",
   description:
-    "Free loan calculator with monthly payment estimates, amortization schedule, loan charts, interest calculations, and repayment breakdown.",
+    "Calculate monthly loan payments, total interest, amortization schedules, and repayment costs with our free online loan calculator.",
 };
 
 export default function LoanLayout({
